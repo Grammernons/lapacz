@@ -1,11 +1,11 @@
 {
- "version": "6.0.0",
- "file": "Lapacz-6.0.0.exe",
- "size": 11416576,
- "sha256": "66aafe8ddf6d7e6d45b89817f9d4af812e9d3bb191539dd5be03550906e18791",
+ "version": "7.0.0",
+ "file": "Lapacz-7.0.0.exe",
+ "size": 10735104,
+ "sha256": "cefa1135744422c5cc67d1e12509e39c790d1fd91c98a1738f61376058dd36c9",
  "notes": [
-  "New look: a proper console with exact dB values, peak readouts, meters with a scale and time to the millisecond",
-  "Mixer with the effects of every track, solo, mute and pan. Drag its edge to make it bigger",
-  "Everything from the last two updates: marker automation, a coach that reads your words, one switch for all plug-ins"
+  "Łapacz is a pure DAW now and opens straight into your songs",
+  "The Beat Finder, Beat Reels and the downloader moved to Łapacz Beats. Get it with one click, everything you loved comes along",
+  "Settings and updates are under the Łapacz button, top left"
  ]
 }
