@@ -1,10 +1,12 @@
 {
- "version": "4.4.2",
- "file": "Lapacz-4.4.2.exe",
- "size": 10821632,
- "sha256": "9ee442f778f46dd3011d13a872a8c464a6f4f4009559325af720047ccb03aaf2",
+ "version": "4.5.0",
+ "file": "Lapacz-4.5.0.exe",
+ "size": 11023360,
+ "sha256": "5d1f556cd5b8450d5185a493f3fd620431adfb9b7f44fd2fd1c29a2aa5aef8a1",
  "notes": [
-  "Fixed: the finder kept asking YouTube for the same beat again and again",
-  "Beats load reliably again when YouTube refuses pieces"
+  "The Producer now sets up your own VST3 plug-ins (EQ, compressor, de-esser, reverb, limiter), listens to each one and corrects it",
+  "Your own plug-ins stay as you set them, the Producer mixes around them",
+  "Fixed: quiet words and whole passages dropping out after a mix",
+  "Fixed: the de-esser hardly touched the sharpest S sounds"
  ]
 }
