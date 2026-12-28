@@ -1,11 +1,11 @@
 {
- "version": "5.4.0",
- "file": "Lapacz-5.4.0.exe",
- "size": 11402240,
- "sha256": "fbb1384e70ee74535128f9632b95bf191295b5146973e7c665aca19ccb01d42f",
+ "version": "6.0.0",
+ "file": "Lapacz-6.0.0.exe",
+ "size": 11416576,
+ "sha256": "66aafe8ddf6d7e6d45b89817f9d4af812e9d3bb191539dd5be03550906e18791",
  "notes": [
-  "The flow coach reads your words: it writes down what you rap and marks every word that is unclear, quiet, late or not what your lyrics say",
-  "Click a marked word to hear it, see why, and fix its level",
-  "Your words are shown under the voice in Automation, one click marks a word"
+  "New look: a proper console with exact dB values, peak readouts, meters with a scale and time to the millisecond",
+  "Mixer with the effects of every track, solo, mute and pan. Drag its edge to make it bigger",
+  "Everything from the last two updates: marker automation, a coach that reads your words, one switch for all plug-ins"
  ]
 }
