@@ -1,10 +1,12 @@
 {
- "version": "4.6.0",
- "file": "Lapacz-4.6.0.exe",
- "size": 11051008,
- "sha256": "99a285eefae709545a5868356dbe61590f4d514802289cdbd3df3eccb5c54c0c",
+ "version": "5.0.0",
+ "file": "Lapacz-5.0.0.exe",
+ "size": 11144704,
+ "sha256": "2d6ac7d456dc3b8cd557b8a32eb73dd2550c4ad3f5e465c4ba245e764b484e3a",
  "notes": [
-  "Łapacz now asks once if it may share usage data. Say no and nothing is sent",
-  "Settings has a switch that also deletes everything already sent"
+  "The Engineer replaces the Producer: tell it what you want in Polish or English and it does exactly that",
+  "It turns any control in any of your VST3 plug-ins, and every order has its own Undo",
+  "Flow coach: timing, breath, last words, mic distance, pops and room, measured on your own take",
+  "Fixes are tried and measured first, and stay only when they are better"
  ]
 }
