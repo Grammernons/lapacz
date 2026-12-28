@@ -1,10 +1,10 @@
 {
- "version": "5.1.0",
- "file": "Lapacz-5.1.0.exe",
- "size": 11201024,
- "sha256": "32d43c78bddb422eef838f967a0bf3967b4c036b732f8526d4a5a7f058d799f6",
+ "version": "5.2.0",
+ "file": "Lapacz-5.2.0.exe",
+ "size": 11206144,
+ "sha256": "1b6d7561c784083c9f6a3c2b2e17b780349d53b7dba8f66b149b06c1569edd92",
  "notes": [
-  "The Engineer can get its own AI for loose wishes like \"make it sound like space\"",
-  "The AI runs on your computer: free, no limits, works offline, and nothing you say leaves it"
+  "Hold Shift for precise mode: no grid, and clips, edges, fades, loop, knobs and faders move ten times slower",
+  "Shift + arrow keys move the selected clips by 2 ms"
  ]
 }
