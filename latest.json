@@ -1,12 +1,10 @@
 {
- "version": "4.5.0",
- "file": "Lapacz-4.5.0.exe",
- "size": 11023360,
- "sha256": "5d1f556cd5b8450d5185a493f3fd620431adfb9b7f44fd2fd1c29a2aa5aef8a1",
+ "version": "4.6.0",
+ "file": "Lapacz-4.6.0.exe",
+ "size": 11051008,
+ "sha256": "99a285eefae709545a5868356dbe61590f4d514802289cdbd3df3eccb5c54c0c",
  "notes": [
-  "The Producer now sets up your own VST3 plug-ins (EQ, compressor, de-esser, reverb, limiter), listens to each one and corrects it",
-  "Your own plug-ins stay as you set them, the Producer mixes around them",
-  "Fixed: quiet words and whole passages dropping out after a mix",
-  "Fixed: the de-esser hardly touched the sharpest S sounds"
+  "Łapacz now asks once if it may share usage data. Say no and nothing is sent",
+  "Settings has a switch that also deletes everything already sent"
  ]
 }
