@@ -1,12 +1,10 @@
 {
- "version": "4.3.0",
- "file": "Lapacz-4.3.0.exe",
- "size": 10732544,
- "sha256": "f7d2640e741caf59b6aecb4afaac648dcc880d5888e76e7cdbb0abf74867c233",
+ "version": "4.3.1",
+ "file": "Lapacz-4.3.1.exe",
+ "size": 10785280,
+ "sha256": "a668d739acc4ab79b1b54c405c56a9eb35d61350f948b50f7fc10abd52b8d17a",
  "notes": [
-  "Updates itself: one button in Settings",
-  "Match your mix to a finished song",
-  "Shared lyrics with translation",
-  "Voice chat and cyphers in rooms"
+  "Beat Reels start at once",
+  "Sound plays while it is still loading, everywhere"
  ]
 }
