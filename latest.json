@@ -1,10 +1,13 @@
 {
- "version": "4.3.1",
- "file": "Lapacz-4.3.1.exe",
- "size": 10785280,
- "sha256": "a668d739acc4ab79b1b54c405c56a9eb35d61350f948b50f7fc10abd52b8d17a",
+ "version": "4.4.0",
+ "file": "Lapacz-4.4.0.exe",
+ "size": 10813952,
+ "sha256": "07eb8055a02dfbd2978522a6ece0afe515fd8178f5356f94d83c4af1612446d5",
  "notes": [
-  "Beat Reels start at once",
-  "Sound plays while it is still loading, everywhere"
+  "New Producer: one click mixes the song, listens back and corrects itself",
+  "Cleaner compressor, de-esser, reverb and limiter",
+  "Arm tracks with the red button, hear yourself with the speaker next to it",
+  "Add FX on the right mouse button, Ctrl+R records",
+  "Updates show up right away when you check"
  ]
 }
