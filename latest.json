@@ -1,10 +1,12 @@
 {
- "version": "5.2.0",
- "file": "Lapacz-5.2.0.exe",
- "size": 11206144,
- "sha256": "1b6d7561c784083c9f6a3c2b2e17b780349d53b7dba8f66b149b06c1569edd92",
+ "version": "5.3.0",
+ "file": "Lapacz-5.3.0.exe",
+ "size": 11238912,
+ "sha256": "f4171e92cb19df47a0ef7a9fdd738d042714b7cad0db9b8c45d38b38eb9bfec5",
  "notes": [
-  "Hold Shift for precise mode: no grid, and clips, edges, fades, loop, knobs and faders move ten times slower",
-  "Shift + arrow keys move the selected clips by 2 ms"
+  "Automation: right-click a track, pick an effect and mark the words where it should work, like with a highlighter",
+  "Your own plug-ins too: the whole plug-in or one of its controls, only in the marked places",
+  "The FX button has a small power switch: all plug-ins of the track off, and back",
+  "Takes line up better, and hearing yourself skips plug-ins that make you late"
  ]
 }
