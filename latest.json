@@ -1,12 +1,11 @@
 {
- "version": "5.3.0",
- "file": "Lapacz-5.3.0.exe",
- "size": 11238912,
- "sha256": "f4171e92cb19df47a0ef7a9fdd738d042714b7cad0db9b8c45d38b38eb9bfec5",
+ "version": "5.4.0",
+ "file": "Lapacz-5.4.0.exe",
+ "size": 11402240,
+ "sha256": "fbb1384e70ee74535128f9632b95bf191295b5146973e7c665aca19ccb01d42f",
  "notes": [
-  "Automation: right-click a track, pick an effect and mark the words where it should work, like with a highlighter",
-  "Your own plug-ins too: the whole plug-in or one of its controls, only in the marked places",
-  "The FX button has a small power switch: all plug-ins of the track off, and back",
-  "Takes line up better, and hearing yourself skips plug-ins that make you late"
+  "The flow coach reads your words: it writes down what you rap and marks every word that is unclear, quiet, late or not what your lyrics say",
+  "Click a marked word to hear it, see why, and fix its level",
+  "Your words are shown under the voice in Automation, one click marks a word"
  ]
 }
