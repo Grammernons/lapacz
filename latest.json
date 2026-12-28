@@ -1,9 +1,10 @@
 {
- "version": "4.4.1",
- "file": "Lapacz-4.4.1.exe",
- "size": 10817536,
- "sha256": "d16730f938c35cf2ed188d32eac9fd7f88a5595556dff50d63b46d72629711c8",
+ "version": "4.4.2",
+ "file": "Lapacz-4.4.2.exe",
+ "size": 10821632,
+ "sha256": "9ee442f778f46dd3011d13a872a8c464a6f4f4009559325af720047ccb03aaf2",
  "notes": [
-  "Updates install by themselves in the background, right after they come out"
+  "Fixed: the finder kept asking YouTube for the same beat again and again",
+  "Beats load reliably again when YouTube refuses pieces"
  ]
 }
