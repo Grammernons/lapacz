@@ -1,10 +1,10 @@
 {
- "version": "7.1.0",
- "file": "Lapacz-7.1.0.exe",
- "size": 10738176,
- "sha256": "52d6e0567c88ed232766c7ffff1fd77fffcfbb2737c7a9a5b10bf721879b326f",
+ "version": "7.1.1",
+ "file": "Lapacz-7.1.1.exe",
+ "size": 11720192,
+ "sha256": "74728d96f2f6c92fffd80819192aa91f0e43fada48f1c9dbefbcc3c31001206e",
  "notes": [
-  "Łapacz is called Wers now: a new name and a new icon, the same app",
-  "Your songs, plug-ins and settings stay where they are"
+  "Safer to trust: the sound engine is part of Wers.exe now, nothing is unpacked to the disk any more",
+  "The program file says who made it and what it is"
  ]
 }
