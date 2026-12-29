@@ -1,12 +1,12 @@
 {
- "version": "7.4.0",
- "file": "Lapacz-7.4.0.exe",
- "size": 11987456,
- "sha256": "5763c8cec1eed724ca20ee26fe5482dd6ea1bc7381022e4f93c21cbc01314634",
+ "version": "7.5.0",
+ "file": "Lapacz-7.5.0.exe",
+ "size": 12047360,
+ "sha256": "903354d4e8464a872618cb9de050cc60dcd6a35a5c010b087b266d965883bf45",
  "notes": [
-  "A File menu: new, open, save, save as and earlier versions. Nothing is saved over your song until you press Save",
-  "My songs: every song seen from above, with a short preview to listen to, search, favorites, tempo and key",
-  "Save a whole song to one file, with its recordings, and open it on another computer",
-  "Wers asks about unsaved changes before it closes, and a crash takes nothing"
+  "Make a beat with your mouth: beatbox the drums and 808, hum the bass and the melody. Notes, From your voice",
+  "Your rhythm is lined up with the beat, and notes that are a bit off are moved into the key of the song",
+  "Teach Wers your own kick, snare and hats in twenty seconds, or correct one and it remembers",
+  "Turn a recording that is already in the song into drums, a bass line or a melody: right-click it"
  ]
 }
