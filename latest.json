@@ -1,12 +1,12 @@
 {
- "version": "7.6.0",
- "file": "Lapacz-7.6.0.exe",
- "size": 12075520,
- "sha256": "12d962b4b6358769e1520941619b765daeb96cde345627c32d5cf9a067895c80",
+ "version": "7.7.0",
+ "file": "Lapacz-7.7.0.exe",
+ "size": 12603904,
+ "sha256": "d8a3b91c18289fbd8ec159f719ce0e0cd25d216f7abfe53aa9a23761be518208",
  "notes": [
-  "Over 100 drum sounds in 24 kits, and 45 instruments: basses, keys, bells, plucks, leads and pads",
-  "Swap every drum on its own, or use your own sample for it",
-  "Beats and melodies made with your voice are now fully put in time, even when you play far off the beat",
-  "The Timing slider lets you keep some of your own feel"
+  "Themes: 33 looks for the whole app, next to File in the top left corner",
+  "Calm ones, ones with character like Blueprint, Tape deck, Old PC and Pocket, and living ones like Black hole, Aurora and Night drive",
+  "Living themes move with your music: the kick, the loudness and the tempo",
+  "The background can be stilled or made more or less visible at the bottom of the Themes menu"
  ]
 }
