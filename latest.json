@@ -1,9 +1,9 @@
 {
- "version": "7.8.1",
- "file": "Lapacz-7.8.1.exe",
- "size": 12603904,
- "sha256": "917b77c6ea386ac9b881f396c097869cf748904e55065ea0bde6104d28250452",
+ "version": "7.9.0",
+ "file": "Lapacz-7.9.0.exe",
+ "size": 12689920,
+ "sha256": "58cfd6d8010311513739b19bc66a5d043ba4fe8f74c171eeec94162e25e0168a",
  "notes": [
-  "Rewinding is gone: living themes move the way they did before"
+  "A new logo, and it changes with the theme you pick: in the app, on the window and on the taskbar"
  ]
 }
