@@ -1,12 +1,12 @@
 {
- "version": "7.3.1",
- "file": "Lapacz-7.3.1.exe",
- "size": 11881472,
- "sha256": "9f5168df99703f48f5be0b7256d0a500f46ceae5e193d88ed323354ec1cec929",
+ "version": "7.4.0",
+ "file": "Lapacz-7.4.0.exe",
+ "size": 11987456,
+ "sha256": "5763c8cec1eed724ca20ee26fe5482dd6ea1bc7381022e4f93c21cbc01314634",
  "notes": [
-  "Plug-ins with look-ahead, like Pro-MB, work while you hear yourself. They step aside only while a take is recorded",
-  "Knobs turned in a plug-in always count, also when nothing plays or the plug-in is off",
-  "Copying a track or an effect keeps the settings of its plug-ins",
-  "If the sound card stops or an effect breaks, the sound comes back by itself"
+  "A File menu: new, open, save, save as and earlier versions. Nothing is saved over your song until you press Save",
+  "My songs: every song seen from above, with a short preview to listen to, search, favorites, tempo and key",
+  "Save a whole song to one file, with its recordings, and open it on another computer",
+  "Wers asks about unsaved changes before it closes, and a crash takes nothing"
  ]
 }
