@@ -1,10 +1,9 @@
 {
- "version": "7.8.0",
- "file": "Lapacz-7.8.0.exe",
- "size": 12606464,
- "sha256": "3fcb7fb6fe8b27566ce986b4e2f9fbc0d8f1b07f3db5616623d3db8d28e34460",
+ "version": "7.8.1",
+ "file": "Lapacz-7.8.1.exe",
+ "size": 12603904,
+ "sha256": "917b77c6ea386ac9b881f396c097869cf748904e55065ea0bde6104d28250452",
  "notes": [
-  "Rewind time with the beat: living themes run backwards in the rhythm of the song, every beat or every bar",
-  "You find it at the bottom of the Themes menu when a living theme is on"
+  "Rewinding is gone: living themes move the way they did before"
  ]
 }
