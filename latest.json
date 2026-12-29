@@ -1,12 +1,12 @@
 {
- "version": "7.5.0",
- "file": "Lapacz-7.5.0.exe",
- "size": 12047360,
- "sha256": "903354d4e8464a872618cb9de050cc60dcd6a35a5c010b087b266d965883bf45",
+ "version": "7.6.0",
+ "file": "Lapacz-7.6.0.exe",
+ "size": 12075520,
+ "sha256": "12d962b4b6358769e1520941619b765daeb96cde345627c32d5cf9a067895c80",
  "notes": [
-  "Make a beat with your mouth: beatbox the drums and 808, hum the bass and the melody. Notes, From your voice",
-  "Your rhythm is lined up with the beat, and notes that are a bit off are moved into the key of the song",
-  "Teach Wers your own kick, snare and hats in twenty seconds, or correct one and it remembers",
-  "Turn a recording that is already in the song into drums, a bass line or a melody: right-click it"
+  "Over 100 drum sounds in 24 kits, and 45 instruments: basses, keys, bells, plucks, leads and pads",
+  "Swap every drum on its own, or use your own sample for it",
+  "Beats and melodies made with your voice are now fully put in time, even when you play far off the beat",
+  "The Timing slider lets you keep some of your own feel"
  ]
 }
