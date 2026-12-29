@@ -1,10 +1,11 @@
 {
- "version": "7.1.1",
- "file": "Lapacz-7.1.1.exe",
- "size": 11720192,
- "sha256": "74728d96f2f6c92fffd80819192aa91f0e43fada48f1c9dbefbcc3c31001206e",
+ "version": "7.2.0",
+ "file": "Lapacz-7.2.0.exe",
+ "size": 11844608,
+ "sha256": "71db722a71b1657bead4ae5f683dbcbd5bdb9b7dddfa16df644702684c43d1a9",
  "notes": [
-  "Safer to trust: the sound engine is part of Wers.exe now, nothing is unpacked to the disk any more",
-  "The program file says who made it and what it is"
+  "Channel panel on the right: an EQ you can grab with your mouse, compressor meter, space and plug-ins of the chosen track",
+  "Make your own drums, 808 and keys, with ready grooves and chords, and an 808 that follows the kick",
+  "The whole song at a glance above the tracks, and quick adding of tracks"
  ]
 }
