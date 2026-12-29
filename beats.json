@@ -1,10 +1,9 @@
 {
- "version": "1.0.0",
- "file": "LapaczBeats-1.0.0.exe",
- "size": 9792512,
- "sha256": "3fc2c5549a2a2e9307fc33c3ebe1ad6595da5dc5d8dc099344081761c59235eb",
+ "version": "1.0.1",
+ "file": "LapaczBeats-1.0.1.exe",
+ "size": 9793536,
+ "sha256": "67f641a4b3ede1a714ad2aeb08ac2b56dcc055629b39bebd31fde03b73b9f4b1",
  "notes": [
-  "Łapacz Beats is its own app now: the Beat Finder, Beat Reels and the downloader",
-  "Loved beats, crates, taste and downloads from Łapacz come along"
+  "The DAW is called Wers now, and beats still go there with one click"
  ]
 }
