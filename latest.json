@@ -1,14 +1,12 @@
 {
- "version": "7.3.0",
- "file": "Lapacz-7.3.0.exe",
- "size": 11871232,
- "sha256": "e48503cb4a165bbe8f9523347f6f8a5aef8ebf5d9e8917db65c3c05516904dd9",
+ "version": "7.3.1",
+ "file": "Lapacz-7.3.1.exe",
+ "size": 11881472,
+ "sha256": "9f5168df99703f48f5be0b7256d0a500f46ceae5e193d88ed323354ec1cec929",
  "notes": [
-  "New recordings have no effects at all until you pick a sound",
-  "Every ready sound is tuned to your recording and equally loud, and what you turned by hand stays",
-  "The Engineer keeps to its own effects and never touches your plug-ins",
-  "Tracks are picked only on the left, and you can drag them up and down",
-  "Hearing yourself stays off once you switch it off",
-  "Plug-in windows follow the main window and open reliably, and stuttering plug-ins get more time by themselves"
+  "Plug-ins with look-ahead, like Pro-MB, work while you hear yourself. They step aside only while a take is recorded",
+  "Knobs turned in a plug-in always count, also when nothing plays or the plug-in is off",
+  "Copying a track or an effect keeps the settings of its plug-ins",
+  "If the sound card stops or an effect breaks, the sound comes back by itself"
  ]
 }
