@@ -1,11 +1,10 @@
 {
- "version": "7.0.0",
- "file": "Lapacz-7.0.0.exe",
- "size": 10735104,
- "sha256": "cefa1135744422c5cc67d1e12509e39c790d1fd91c98a1738f61376058dd36c9",
+ "version": "7.1.0",
+ "file": "Lapacz-7.1.0.exe",
+ "size": 10738176,
+ "sha256": "52d6e0567c88ed232766c7ffff1fd77fffcfbb2737c7a9a5b10bf721879b326f",
  "notes": [
-  "Łapacz is a pure DAW now and opens straight into your songs",
-  "The Beat Finder, Beat Reels and the downloader moved to Łapacz Beats. Get it with one click, everything you loved comes along",
-  "Settings and updates are under the Łapacz button, top left"
+  "Łapacz is called Wers now: a new name and a new icon, the same app",
+  "Your songs, plug-ins and settings stay where they are"
  ]
 }
