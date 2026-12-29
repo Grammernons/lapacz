@@ -1,13 +1,12 @@
 {
- "version": "8.0.0",
- "file": "Lapacz-8.0.0.exe",
- "size": 12704256,
- "sha256": "6401c8980da464d83089c53eadcfdc4aa49ff4e78e96a3350bebc6a83b3fed2e",
+ "version": "8.1.0",
+ "file": "Lapacz-8.1.0.exe",
+ "size": 12706304,
+ "sha256": "22b52676ca5777cfe501a0d009806b96d39dcc0b1dcb7b3ebc64b26e075d2dab",
  "notes": [
-  "Wers is called Grim now. Your songs, plug-ins and settings stay where they are",
-  "The logo comes alive: now and then the scythe cuts through the G",
-  "Very quiet interface sounds. Make them louder, quieter or switch them off in Settings",
-  "A gear in the top right corner opens Settings, also the mic and headphones",
-  "Songs are saved as .grim files, and older .wers files still open"
+  "Drag a clip straight up or down onto another track: it keeps its place in time, also several at once",
+  "Clips on top of each other are drawn see-through, so you see both",
+  "With Snap off or Shift held, a clip waits for a small push before it moves",
+  "Pressing Shift in the middle of a move no longer makes the clip jump"
  ]
 }
