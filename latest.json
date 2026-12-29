@@ -1,12 +1,10 @@
 {
- "version": "7.7.0",
- "file": "Lapacz-7.7.0.exe",
- "size": 12603904,
- "sha256": "d8a3b91c18289fbd8ec159f719ce0e0cd25d216f7abfe53aa9a23761be518208",
+ "version": "7.8.0",
+ "file": "Lapacz-7.8.0.exe",
+ "size": 12606464,
+ "sha256": "3fcb7fb6fe8b27566ce986b4e2f9fbc0d8f1b07f3db5616623d3db8d28e34460",
  "notes": [
-  "Themes: 33 looks for the whole app, next to File in the top left corner",
-  "Calm ones, ones with character like Blueprint, Tape deck, Old PC and Pocket, and living ones like Black hole, Aurora and Night drive",
-  "Living themes move with your music: the kick, the loudness and the tempo",
-  "The background can be stilled or made more or less visible at the bottom of the Themes menu"
+  "Rewind time with the beat: living themes run backwards in the rhythm of the song, every beat or every bar",
+  "You find it at the bottom of the Themes menu when a living theme is on"
  ]
 }
