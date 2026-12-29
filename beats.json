@@ -1,9 +1,9 @@
 {
- "version": "1.0.2",
- "file": "LapaczBeats-1.0.2.exe",
- "size": 9799680,
- "sha256": "fd02054d636813aa10cdc865ca675268bf5d5fa2758600feb6a768b9ba50c75d",
+ "version": "1.0.3",
+ "file": "LapaczBeats-1.0.3.exe",
+ "size": 9806848,
+ "sha256": "4e9aad87fca98ae1525e32a9c1969c684455119022e3250f82f68cec1972b6d2",
  "notes": [
-  "Cleaner behaviour, so Windows has less to worry about"
+  "The DAW is called Grim now, so the buttons here say so too"
  ]
 }
