@@ -1,9 +1,9 @@
 {
- "version": "1.0.1",
- "file": "LapaczBeats-1.0.1.exe",
- "size": 9793536,
- "sha256": "67f641a4b3ede1a714ad2aeb08ac2b56dcc055629b39bebd31fde03b73b9f4b1",
+ "version": "1.0.2",
+ "file": "LapaczBeats-1.0.2.exe",
+ "size": 9799680,
+ "sha256": "fd02054d636813aa10cdc865ca675268bf5d5fa2758600feb6a768b9ba50c75d",
  "notes": [
-  "The DAW is called Wers now, and beats still go there with one click"
+  "Cleaner behaviour, so Windows has less to worry about"
  ]
 }
